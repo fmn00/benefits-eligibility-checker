@@ -1,8 +1,8 @@
-# RuleTrace
+# RuleTrace: Benefits Eligibility Checker
 
 Works out who qualifies for food programs, shows the law behind every figure, and finds everyone who was paid wrongly when a rule turns out to be wrong.
 
-<a href="https://github.com/fmn00/ruletrace/issues/new?template=request-access.yml"><img src="docs/request-access.svg" height="44" alt="Request access to the code"></a>
+<a href="https://github.com/fmn00/benefits-eligibility-checker/issues/new?template=request-access.yml"><img src="docs/request-access.svg" height="44" alt="Request access to the code"></a>
 
 ![A household: the old answer, the new one, and the regulation behind each step](docs/household.png)
 
@@ -61,7 +61,7 @@ This is a demo project. The rules are real. Every household is invented, and so 
 
 The code is private. I give access to people who ask.
 
-1. [Request access](https://github.com/fmn00/ruletrace/issues/new?template=request-access.yml) and say who you are and what you need it for. The form is public, so if you would rather not say it here, write to [frrkh00@gmail.com](mailto:frrkh00@gmail.com).
+1. [Request access](https://github.com/fmn00/benefits-eligibility-checker/issues/new?template=request-access.yml) and say who you are and what you need it for. The form is public, so if you would rather not say it here, write to [frrkh00@gmail.com](mailto:frrkh00@gmail.com).
 2. I read every request myself. If I approve it, you get an invitation to a private copy that you can read and run.
 3. Access is for evaluation. Using it in a product or a business needs a license.
 
